@@ -37,3 +37,9 @@ def norma(t):
 
 def palabras(t):
     return [w for w in (norma(x) for x in re.split(r'[\s,.;:]+', t)) if w]
+
+def norma2(t):
+    """Not in the protocol, reported apart: norma() plus b = v and ce, ci = ze, zi (spellings of the time)."""
+    t = norma(t).replace('b', 'u')
+    t = re.sub(r'z(?=[ei])', 'c', t)
+    return re.sub(r'(.)\1', r'\1', t)

@@ -12,3 +12,12 @@ The first copies stay in the git history (commit f666a83).
 | 24 | ey? | ep | The second letter has the long descender of the p in ep and ip. |
 | 16 | az? (after 65 at) | ap | The second letter has the long descender of p; no tail of z. |
 | 25 | V_ (after ed) | V | No bar under the V here, unlike the V_ of lines 01-09. |
+
+## cifra_84.txt (3602,84)
+
+Seen again on 1 January 2027, after the key was frozen and after 83 was copied; the fix is by shape only, the same as in 52.
+
+| Line | Was | Now | Reason |
+|:-:|:-:|:-:|:-|
+| 01, 04, 09, 10, 13, 15, 21, 23, 25, 26 | 16 | ib | The same shape as in 52: a dotted i and a b with a tall stem. All ten places were seen. The held-out test is reported on the copy before and after this fix. |
+| 01 | ey? (after 65 y) | ep | The second letter has the long descender of p, as in line 24 of 52. Here ep stands for le (llegan), as in empleando in 52. |

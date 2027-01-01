@@ -1,0 +1,86 @@
+key_file	our_groups_found	same_value	share_of_our_120	examples
+onate1648_key.tsv	74	71	0.59	1=r 2=i 4=a 6=c 8=e 11=n 13=o 15=u 18=s 25=ca 26=ce 27=ci
+wrangel1648_key.tsv	33	2	0.02	15=u 30=a
+magdeburg1647_key.tsv	13	2	0.02	t=l z=a
+juanjose1650_key.tsv	46	2	0.02	4=a 8=e
+claudiamedici1646_key_frozen.tsv	12	2	0.02	g=i s=n
+claudiamedici1646_key.tsv	12	2	0.02	g=i s=n
+baner1640_key_r4325c.json	36	2	0.02	2=i 6=c
+vibejuel1651_key.tsv	13	1	0.01	11=n
+torstenson1645_key.tsv	37	1	0.01	15=u
+todenwarth1643_key.tsv	10	1	0.01	h=m
+sophie1644_letter_cipher_key.tsv	10	1	0.01	h=m
+rakoczi1644_key.tsv	39	1	0.01	z=a
+piccolomini1646_key_frozen.tsv	12	1	0.01	7=o
+piccolomini1646_key.tsv	12	1	0.01	7=o
+nicholas1651_key.tsv	13	1	0.01	2=i
+letellier1650_key.tsv	15	1	0.01	e=f
+hatzfeldt1641_key.tsv	8	1	0.01	8=e
+genes1643_key_K4c.tsv	41	1	0.01	2=i
+genes1643_key_K4b.tsv	40	1	0.01	2=i
+charlesi1645nicholas_key.tsv	35	1	0.01	1=r
+cardenas1650_key_B.tsv	53	1	0.01	g=i
+cardenas1650_key_A.tsv	42	1	0.01	g=i
+blaufeldt1646_key_frozen.tsv	13	1	0.01	30=a
+blaufeldt1646_key.tsv	15	1	0.01	30=a
+baner1640_key.json	27	1	0.01	11=n
+albornoz1648_key_K2.tsv	21	1	0.01	g=i
+vind1647_key.tsv	12	0	0.00	
+vibejuel1649_key.tsv	12	0	0.00	
+velada1640_key_siruela1644.tsv	11	0	0.00	
+torstenson1645_key_additions_treaty_2026-12-24.tsv	0	0	0.00	
+torstenson1645_key_additions_2026-12-24.tsv	2	0	0.00	
+todenwarth1643b_key.tsv	5	0	0.00	
+thumbshirn1647_key_1647.tsv	22	0	0.00	
+thumbshirn1647_key_0003.tsv	14	0	0.00	
+strasbourg1642_key.tsv	12	0	0.00	
+sophie1644_letter_cipher.tsv	0	0	0.00	
+sanderson1648_key.tsv	6	0	0.00	
+ronquillo1646_key.tsv	55	0	0.00	
+ronquillo1645_witness_table_frias28.tsv	12	0	0.00	
+ronquillo1645_key.tsv	46	0	0.00	
+ridolfi1646_key.tsv	23	0	0.00	
+oxenstierna1644_key.tsv	29	0	0.00	
+oneill1644ormonde_key.tsv	18	0	0.00	
+montereul1646_key.tsv	15	0	0.00	
+mineja1650_key.tsv	0	0	0.00	
+methodius1647_key.tsv	0	0	0.00	
+mercy1648_key.tsv	15	0	0.00	
+mazfouquet1652_second_reading_table.tsv	17	0	0.00	
+mazfouquet1652_key.tsv	26	0	0.00	
+marinus1641_key.tsv	24	0	0.00	
+juel1647_key_frozen.tsv	25	0	0.00	
+juel1647_key.tsv	25	0	0.00	
+juel1647_decryption_king_three_tables.txt	0	0	0.00	
+juel1647_decryption_chancellor_three_tables.txt	0	0	0.00	
+hm1648_key.txt	15	0	0.00	
+gondi1649_key_frozen.tsv	11	0	0.00	
+gondi1649_key.tsv	12	0	0.00	
+gondi1644_key.tsv	9	0	0.00	
+frankenthal1646_key_frozen.tsv	21	0	0.00	
+frankenthal1646_key.tsv	22	0	0.00	
+eaton1649_key.tsv	12	0	0.00	
+digby1645_key.tsv	1	0	0.00	
+cops1641_key.tsv	0	0	0.00	
+conde1651_key_names_1652.tsv	20	0	0.00	
+conde1651_key_K2b.tsv	6	0	0.00	
+conde1651_key.tsv	11	0	0.00	
+cobe1644_key.tsv	12	0	0.00	
+clarendon1649ireland_key.tsv	35	0	0.00	
+chigi1649_key.tsv	15	0	0.00	
+charlesii1650nicholas_key.tsv	2	0	0.00	
+charlesi1646nicholas_key.tsv	25	0	0.00	
+charlesi1645june_key.tsv	26	0	0.00	
+butzbach1641_key.tsv	13	0	0.00	
+briceno1645_key.tsv	26	0	0.00	
+baner1640_key_r4266.json	19	0	0.00	
+baner1640_key_r4123.json	32	0	0.00	
+baner1640_key_r4122.json	27	0	0.00	
+baner1640_key_codeletters.tsv	2	0	0.00	
+bagno1652_key.txt	17	0	0.00	
+armanni1642_key.tsv	10	0	0.00	
+albornoz1648_onate_1648-10-20_key.json	40	0	0.00	
+albornoz1648_onate_1648-10-20_KEY_EVIDENCE.tsv	2	0	0.00	
+albornoz1648_key_K2b_additions.tsv	17	0	0.00	
+albornoz1648_key_K1.tsv	41	0	0.00	
+albornoz1646_key.tsv	25	0	0.00	
