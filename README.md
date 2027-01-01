@@ -13,7 +13,7 @@
 | **Key** | The key of Oñate at Naples, 1648, rebuilt by Craig Vander Galien (Cyphersolver, `targets/onate1648`, issue #1477). **Not a new key.** |
 | **Groups copied** | 502 (item 52) and 522 (item 84) |
 | **Held-out test (84 against 83)** | 0.770 on the copy as saved; 0.793 after one recurring sign was fixed by its shape. Result **weak**: the threshold, written beforehand, was 0.80. None of 200 shuffled keys goes above 0.307. |
-| **Whole words** | 84 with the frozen table: 169 of 231 (73.2%). 52: 202 of 222 (91.0%). Both, with the values added afterwards: 406 of 453 (89.6%). |
+| **Whole words** | 84 with the frozen table: 169 of 231 (73.2%). 52: 202 of 222 (91.0%). Both, with the values added afterwards: 406 of 453 (89.6%). With copy v2 (two signs corrected on the scan): 408 of 453 (90.1%). |
 | **Cyphersolver issue** | [#5967](https://github.com/dbourdeau/cyphersolver/issues/5967) |
 
 ## What they say
@@ -40,10 +40,11 @@ Full Spanish reading and English translation in [`resultados/lectura.md`](result
 - It was then compared with the 85 key tables in Cyphersolver dated 1640-1652 (`resultados/comparacion_claves.tsv`).
   - `onate1648` gives the same value for 71 of the 74 groups the two tables share.
   - No other table gets more than 2. This includes `juanjose1650`, `cardenas1650` (tables A and B), `genes1643`, `briceno1645`, `albornoz1646`, `albornoz1648` and `ronquillo1645`.
-  - The three differences:
-    - 7: «o» here, «d» there;
-    - `m`: «s» here, «c» there;
-    - 17: misread here as «iu»; it is the «j» that onate1648 gives.
+  - The three differences, looked at again on the scan on 1 January 2027 (issue #5967):
+    - **7: a variant.** It is a crossed 7, seen in 52, lines 13 and 17. It is «o» all three times (*se ofrecen*, *podría ofrecer*, *Piombino*). In onate1648 it is «d».
+    - **`m`: two signs.** The one that is «s» is an upside-down m (ɯ), its strokes open at the top: seen in 52, lines 02, 03, 17 and 26, and in 84, line 18. The one in *declarada* (52, line 26) is a normal m, and it is «c», as in onate1648. So *declarada* is not a slip. The other «m» that are «s» were not checked one by one, and the copy does not yet tell them apart.
+    - **17: no difference.** It is the I of *Iustiniano*, and I and J are the same letter.
+    - **`tac`: a variant.** It is clear in 84, line 26: «no tac sido posible», *no haviendo sido posible*. In onate1648 it is «tra».
 - Held-out test (`resultados/prueba.md`), with the measure written beforehand in `resultados/protocolo.md`:
   - 0.770 on the copy of 84 as saved before the table;
   - 0.793 after «16» was changed to «ib» in ten places, by the shape of the sign;
@@ -51,9 +52,11 @@ Full Spanish reading and English translation in [`resultados/lectura.md`](result
   - the positive control (`briceno1645`) gives 0.937.
   - This is under 0.80, so the result is **weak**. Nearly all that is missing is nomenclator words that do not occur in 52 (Condé, Cataluña, Puerto, Piamonte, Imperio…), not wrong values.
 - Whole-word count (`resultados/recuento.md`): the figures in the table above.
+- **Copy v2** (`transcripcion/correcciones_imagen_v2.tsv`). Two signs we had copied as «x-» are the capital «A» (= d): 52, line 27 (*voluntad*), and 84, line 25 (*calidad*). With it, 203 of 222 in 52 and 205 of 231 in 84 (`resultados/recuento_v2.md`).
+- **Where the cipher and the clear copy differ** (`resultados/diferencias.md`), word by word. In 52 there are seven slips of the clerk, four of them `ot` (do) for `ox` (no); five were seen on the scan. There are also four places where the text is different and three doubts in our copy. In 84 there are two slips, four places with a different text, five copy doubts, and *aunque*, not explained.
 
 **Inferred** (with the reason):
-- 34 values added or corrected after the test (`analisis/tabla_adiciones.tsv`), each with its reason. Nearly all come from the context of 84 against 83. Seven agree with the onate1648 table: 17 j, 72 aviso, `gle` Francia, 202 todo, `boc` Príncipe, `duq` mucha and `d` b. One does not: `tac`, which is «haviendo» here and «tra» there.
+- 34 values added or corrected after the test (`analisis/tabla_adiciones.tsv`), each with its reason. Nearly all come from the context of 84 against 83. Seven agree with the onate1648 table: 17 j, 72 aviso, `gle` Francia, 202 todo, `boc` Príncipe, `duq` mucha and `d` b. One does not: `tac`, which is «haviendo» here and «tra» there (seen on the scan).
 - 4, 3 and 300 are written in figures inside the cipher and are numbers.
 - The clear copies are not literal copies of the cipher. The cipher of 52 says «para la Sala Regia», «una tasa» and «sintiendo Venecia»; the cipher of 84 says «4 baxeles con gente» and does not name Barcelona.
 - The same cipher was in use at Genoa in March 1647 and at Naples in 1648. It may be a general cipher of the ministers in Italy; this has not been checked.
@@ -103,9 +106,9 @@ To repeat: `python3 -I analisis/prueba.py .` and `python3 -I analisis/recuento.p
 
 ## Files
 
-- `transcripcion/`: copies of the cipher (52 and 84), of the clear letters (51 and 83), and corrections.
+- `transcripcion/`: copies of the cipher (52 and 84; v1 and v2), of the clear letters (51 and 83), and corrections.
 - `analisis/`: programs, frozen table and added values.
-- `resultados/`: protocol, test, count, comparison with other keys, full decipherment and reading.
+- `resultados/`: protocol, test, count (v1 and v2), differences between cipher and clear copy, comparison with other keys, full decipherment and reading.
 - `datos/PROCEDENCIA.md`: where everything comes from.
 
 ## Licence

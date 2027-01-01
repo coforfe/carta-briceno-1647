@@ -13,7 +13,7 @@
 | **Clave** | La de Oñate en Nápoles, 1648, que rehízo Craig Vander Galien (Cyphersolver, `targets/onate1648`, aviso #1477). **No es una clave nueva.** |
 | **Grupos copiados** | 502 (pieza 52) y 522 (pieza 84) |
 | **Prueba en la pieza apartada (84 frente a 83)** | 0,770 con la copia tal como se guardó; 0,793 tras corregir por su forma un signo repetido. Resultado **débil**: el umbral, escrito antes, era 0,80. Ninguna de las 200 claves barajadas pasa de 0,307. |
-| **Palabras enteras** | 84 con la tabla congelada: 169 de 231 (73,2 %). 52: 202 de 222 (91,0 %). Las dos, con los valores añadidos después: 406 de 453 (89,6 %). |
+| **Palabras enteras** | 84 con la tabla congelada: 169 de 231 (73,2 %). 52: 202 de 222 (91,0 %). Las dos, con los valores añadidos después: 406 de 453 (89,6 %). Con la copia v2 (dos signos corregidos en la imagen): 408 de 453 (90,1 %). |
 | **Aviso en Cyphersolver** | [#5967](https://github.com/dbourdeau/cyphersolver/issues/5967) |
 
 ## Lo que dicen
@@ -40,10 +40,11 @@ Lectura completa en español y traducción al inglés en [`resultados/lectura.md
 - Después se comparó con las 85 tablas de claves de Cyphersolver fechadas entre 1640 y 1652 (`resultados/comparacion_claves.tsv`).
   - La de `onate1648` da el mismo valor en 71 de los 74 grupos que tienen las dos.
   - Ninguna otra pasa de 2. Entre ellas están `juanjose1650`, `cardenas1650` (tablas A y B), `genes1643`, `briceno1645`, `albornoz1646` y `albornoz1648` y `ronquillo1645`.
-  - Las tres diferencias:
-    - 7: aquí «o», allí «d»;
-    - `m`: aquí «s», allí «c»;
-    - 17: aquí se leyó mal «iu», cuando es la «j» que da onate1648.
+  - Las tres diferencias, vistas otra vez en la imagen el 1 de enero de 2027 (aviso #5967):
+    - **7: variante.** Es un 7 cruzado, visto en 52, renglones 13 y 17. Vale «o» las tres veces (*se ofrecen*, *podría ofrecer*, *Piombino*). En onate1648 vale «d».
+    - **`m`: son dos signos.** El que vale «s» es una m del revés (ɯ), con los trazos abiertos por arriba: visto en 52, renglones 02, 03, 17 y 26, y en 84, renglón 18. El de *declarada* (52, renglón 26) es una m normal, y vale «c», como en onate1648. Así que *declarada* no es un desliz. Los demás «m» que valen «s» no se han mirado uno a uno, y la copia aún no los separa.
+    - **17: no hay diferencia.** Es la I de *Iustiniano*, y la I y la J son la misma letra.
+    - **`tac`: variante.** Se ve claro en 84, renglón 26: «no tac sido posible», *no haviendo sido posible*. En onate1648 vale «tra».
 - Prueba en la pieza apartada (`resultados/prueba.md`), con la medida escrita antes en `resultados/protocolo.md`:
   - 0,770 con la copia de 84 tal como se guardó antes de la tabla;
   - 0,793 tras cambiar «16» por «ib» en diez sitios, por la forma del signo;
@@ -51,9 +52,11 @@ Lectura completa en español y traducción al inglés en [`resultados/lectura.md
   - el control positivo (`briceno1645`) da 0,937.
   - Queda por debajo de 0,80 y es un resultado **débil**. Casi todo lo que falta son palabras del nomenclátor que no salen en 52 (Condé, Cataluña, Puerto, Piamonte, Imperio…), no valores equivocados.
 - Recuento por palabras enteras (`resultados/recuento.md`): las cifras de la tabla de arriba.
+- **Copia v2** (`transcripcion/correcciones_imagen_v2.tsv`). Dos signos que copiamos «x-» son la «A» mayúscula (= d): 52, renglón 27 (*voluntad*), y 84, renglón 25 (*calidad*). Con ella, 203 de 222 en 52 y 205 de 231 en 84 (`resultados/recuento_v2.md`).
+- **Dónde difieren la cifra y la copia en claro** (`resultados/diferencias.md`), palabra por palabra. En 52 hay siete deslices del que cifró, cuatro de ellos `ot` (do) por `ox` (no); cinco se han visto en la imagen. Hay además cuatro sitios en que el texto es otro y tres dudas de nuestra copia. En 84 hay dos deslices, cuatro sitios con otro texto, cinco dudas de copia y *aunque*, sin explicar.
 
 **Inferido** (con su motivo):
-- 34 valores añadidos o corregidos después de la prueba (`analisis/tabla_adiciones.tsv`), cada uno con su motivo. Salen casi todos del contexto de 84 frente a 83. Siete coinciden con la tabla de onate1648: 17 j, 72 aviso, `gle` Francia, 202 todo, `boc` Príncipe, `duq` mucha y `d` b. Uno no coincide: `tac`, que aquí es «haviendo» y allí «tra».
+- 34 valores añadidos o corregidos después de la prueba (`analisis/tabla_adiciones.tsv`), cada uno con su motivo. Salen casi todos del contexto de 84 frente a 83. Siete coinciden con la tabla de onate1648: 17 j, 72 aviso, `gle` Francia, 202 todo, `boc` Príncipe, `duq` mucha y `d` b. Uno no coincide: `tac`, que aquí es «haviendo» y allí «tra» (visto en la imagen).
 - 4, 3 y 300 van en cifras dentro de la cifra y son números.
 - Las copias en claro no son copia literal de la cifra. La cifra de 52 dice «para la Sala Regia», «una tasa» y «sintiendo Venecia»; la de 84 dice «4 baxeles con gente» y no nombra Barcelona.
 - La misma cifra se usaba en Génova en marzo de 1647 y en Nápoles en 1648. Puede ser una cifra general de los ministros de Italia, pero no lo hemos comprobado.
@@ -103,9 +106,9 @@ Para repetirlo: `python3 -I analisis/prueba.py .` y `python3 -I analisis/recuent
 
 ## Archivos
 
-- `transcripcion/`: copias de la cifra (52 y 84), de las cartas en claro (51 y 83) y correcciones.
+- `transcripcion/`: copias de la cifra (52 y 84; v1 y v2), de las cartas en claro (51 y 83) y correcciones.
 - `analisis/`: programas, tabla congelada y valores añadidos.
-- `resultados/`: protocolo, prueba, recuento, comparación con otras claves, descifrado completo y lectura.
+- `resultados/`: protocolo, prueba, recuento (v1 y v2), diferencias entre cifra y claro, comparación con otras claves, descifrado completo y lectura.
 - `datos/PROCEDENCIA.md`: de dónde sale cada cosa.
 
 ## Licencia
