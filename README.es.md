@@ -14,7 +14,7 @@
 | **Grupos copiados** | 502 (pieza 52) y 522 (pieza 84) |
 | **Prueba en la pieza apartada (84 frente a 83)** | 0,770 con la copia tal como se guardó; 0,793 tras corregir por su forma un signo repetido. Resultado **débil**: el umbral, escrito antes, era 0,80. Ninguna de las 200 claves barajadas pasa de 0,307. |
 | **Palabras enteras** | 84 con la tabla congelada: 169 de 231 (73,2 %). 52: 202 de 222 (91,0 %). Las dos, con los valores añadidos después: 406 de 453 (89,6 %). |
-| **Aviso en Cyphersolver** | pendiente |
+| **Aviso en Cyphersolver** | [#5967](https://github.com/dbourdeau/cyphersolver/issues/5967) |
 
 ## Lo que dicen
 

@@ -14,7 +14,7 @@
 | **Groups copied** | 502 (item 52) and 522 (item 84) |
 | **Held-out test (84 against 83)** | 0.770 on the copy as saved; 0.793 after one recurring sign was fixed by its shape. Result **weak**: the threshold, written beforehand, was 0.80. None of 200 shuffled keys goes above 0.307. |
 | **Whole words** | 84 with the frozen table: 169 of 231 (73.2%). 52: 202 of 222 (91.0%). Both, with the values added afterwards: 406 of 453 (89.6%). |
-| **Cyphersolver issue** | pending |
+| **Cyphersolver issue** | [#5967](https://github.com/dbourdeau/cyphersolver/issues/5967) |
 
 ## What they say
 
